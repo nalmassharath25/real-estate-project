@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Homes | Find Your Perfect Property</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Dream<span>Homes</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Home Section -->
+        <section id="home">
+            <div class="hero-content">
+                <h1 class="animated-text">Find Your Dream Home</h1>
+                <p>We help you find the perfect place to call home, with a seamless and enjoyable experience.</p>
+                <a href="#properties" class="cta-button">Explore Listings</a>
+            </div>
+            <div class="scroll-down">
+                <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- 2. About Section -->
+        <section id="about" class="content-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="pic1.jpg" alt="Real Estate Team Meeting">
+                    </div>
+                    <div class="about-text">
+                        <h2>Your Trusted Partner in Real Estate</h2>
+                        <p>With over <strong>15 years of experience</strong>, Dream Homes has been a cornerstone in the local real estate market. Our mission is to provide unparalleled service, expert guidance, and personalized solutions to every client.</p>
+                        <p>Our vision is to simplify the property buying and selling process, making it a memorable and positive journey. We believe in integrity, commitment, and building lasting relationships.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Service Section -->
+        <section id="services" class="content-section">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fa-solid fa-house-chimney-window"></i>
+                        <h3>Property Buying</h3>
+                        <p>Find your ideal property with our expert agents guiding you every step of the way.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                        <h3>Property Selling</h3>
+                        <p>Get the best value for your property with our strategic marketing and negotiation skills.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fa-solid fa-key"></i>
+                        <h3>Renting Assistance</h3>
+                        <p>We help you find the perfect rental property that fits your needs and budget.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fa-solid fa-gavel"></i>
+                        <h3>Legal Advisory</h3>
+                        <p>Navigate the legal complexities of real estate with advice from our trusted experts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Property Section -->
+        <section id="properties" class="content-section">
+            <div class="container">
+                <h2>Featured Properties</h2>
+                <div class="property-filter">
+                    <input type="text" id="propertySearch" placeholder="Search by location, e.g., 'Miami'">
+                </div>
+                <div class="property-grid">
+                    <!-- Property Card 1 -->
+                    <div class="property-card" data-location="Miami">
+                        <img src="pic2.jpg" alt="Modern Villa">
+                        <div class="property-details">
+                            <h3>Modern Beachfront Villa</h3>
+                            <p class="price">$2,500,000</p>
+                            <p class="location"><i class="fa-solid fa-map-marker-alt"></i> Miami, FL</p>
+                            <div class="property-specs">
+                                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                            </div>
+                            <button class="details-button">View Details</button>
+                        </div>
+                    </div>
+                     <!-- Property Card 2 -->
+                    <div class="property-card" data-location="Aspen">
+                        <img src="pic3.jpg" alt="Mountain Retreat">
+                        <div class="property-details">
+                            <h3>Cozy Mountain Retreat</h3>
+                            <p class="price">$1,800,000</p>
+                            <p class="location"><i class="fa-solid fa-map-marker-alt"></i> Aspen, CO</p>
+                            <div class="property-specs">
+                                <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            </div>
+                            <button class="details-button">View Details</button>
+                        </div>
+                    </div>
+                     <!-- Property Card 3 -->
+                    <div class="property-card" data-location="New York">
+                        <img src="pic4.jpg" alt="Urban Penthouse">
+                        <div class="property-details">
+                            <h3>Urban Luxury Penthouse</h3>
+                            <p class="price">$4,200,000</p>
+                            <p class="location"><i class="fa-solid fa-map-marker-alt"></i> New York, NY</p>
+                            <div class="property-specs">
+                                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            </div>
+                            <button class="details-button">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Blog Section -->
+        <section id="blog" class="content-section">
+            <div class="container">
+                <h2>Real Estate Insights</h2>
+                 <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <div class="blog-card">
+                        <img src="pic5.jpg" alt="Interior Design">
+                        <div class="blog-content">
+                            <h3>5 Tips for First-Time Home Buyers</h3>
+                            <p>Buying your first home can be daunting. Here are five essential tips to help you navigate the process...</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                    <!-- Blog Post 2 -->
+                    <div class="blog-card">
+                        <img src="pic6.jpg" alt="Market Trends">
+                        <div class="blog-content">
+                            <h3>Understanding the Current Market Trends</h3>
+                            <p>Is it a buyer's or seller's market? We break down the latest trends to keep you informed...</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                     <!-- Blog Post 3 -->
+                    <div class="blog-card">
+                        <img src="pic3.jpg" alt="Investment Property">
+                        <div class="blog-content">
+                            <h3>How to Maximize Your Property's Value</h3>
+                            <p>Simple renovations and staging tricks can significantly boost your home's selling price...</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                                <small class="error-message"></small>
+                            </div>
+                             <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                                <small class="error-message"></small>
+                            </div>
+                             <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <small class="error-message"></small>
+                            </div>
+                            <button type="submit" class="cta-button">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><i class="fa-solid fa-map-marker-alt"></i> 123 Dream Lane, Realville, RS 45678</p>
+                        <p><i class="fa-solid fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fa-solid fa-envelope"></i> contact@dreamhomes.com</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Dream Homes. All Rights Reserved.</p>
+    </footer>
+
+    <script src="main.js">
+        // Get the search input element
+const propertySearch = document.getElementById('propertySearch');
+// Get all property cards
+const propertyCards = document.querySelectorAll('.property-card');
+
+// Add an event listener to the search input
+propertySearch.addEventListener('input', (e) => {
+    const searchValue = e.target.value.toLowerCase().trim();
+    // Loop through each property card
+    propertyCards.forEach((card) => {
+        const location = card.getAttribute('data-location').toLowerCase();
+        // Check if the location matches the search value
+        if (location.includes(searchValue)) {
+            card.style.display = 'block'; // Show the card if it matches
+        } else {
+            card.style.display = 'none'; // Hide the card if it doesn't match
+        }
+    });
+});
+    </script>
+</body>
+</html>
